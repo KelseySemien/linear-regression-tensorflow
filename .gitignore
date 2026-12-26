@@ -29,6 +29,7 @@ Thumbs.db
 # TensorFlow logs
 logs/
 *.ckpt
-*.pb._*
+*.pb
+._*
 .env
 node_modules/
