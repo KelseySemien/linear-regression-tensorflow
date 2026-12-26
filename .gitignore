@@ -30,3 +30,6 @@ Thumbs.db
 logs/
 *.ckpt
 *.pb
+._*
+.env
+node_modules/
