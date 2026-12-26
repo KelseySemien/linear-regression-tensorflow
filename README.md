@@ -20,7 +20,6 @@ This project implements a simple linear regression model to learn the relationsh
 | File | Description |
 |------|-------------|
 | `linear_regression.py` | Main Python script with complete implementation |
-| `module 3 critical thinking.pdf` | Written analysis and experimental documentation |
 | `/screenshots/` | Contains all output plots and terminal screenshots |
 
 ### Screenshots
